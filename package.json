@@ -20,7 +20,7 @@
     "./nuxt": "./lib/nuxt.js",
     "./rollup": "./lib/rollup.js",
     "./vite": "./lib/vite.js",
-    "./vite.d": "./lib/vite.d.js",
+    "./vite.d": "./lib/vite.d.ts",
     "./webpack": "./lib/webpack.js",
     "./rspack": "./lib/rspack.js",
     "./esbuild": "./lib/esbuild.js",
